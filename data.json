@@ -1,0 +1,30 @@
+{
+  "constants": {
+    "baseSpeed": 1,
+    "baseDiameter": 1,
+    "foodDensity": 1,
+    "baseFoodXP": 10,
+    "xpPerEgg": 100
+  },
+
+  "dinosaur": [
+    { "name": "Raptor", "mods": { "speedMult": 1.3 } },
+    { "name": "Bronto", "mods": { "sizeMult": 1.5 } },
+    { "name": "Scholar", "mods": { "xpMult": 1.4 } }
+  ],
+
+  "relic": [
+    { "name": "Swift Relic", "mods": { "speedMult": 1.15 } },
+    { "name": "Ancient Relic", "mods": { "xpMult": 1.2 } }
+  ],
+
+  "fossil": [
+    { "name": "Growth Fossil", "mods": { "sizeMult": 1.2 } },
+    { "name": "Balanced Fossil", "mods": { "xpMult": 1.1 } }
+  ],
+
+  "amber": [
+    { "name": "Pure Amber", "mods": { "xpMult": 1.25 } },
+    { "name": "Heavy Amber", "mods": { "sizeMult": 1.3 } }
+  ]
+}

@@ -1,0 +1,89 @@
+/* Lock page */
+html, body {
+    height: 100%;
+    margin: 0;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    padding: 20px;
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+.slot-row {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 10px;
+}
+
+.slot {
+    width: 90px;
+    height: 50px;
+    cursor: pointer;
+    border: 1px solid #888;
+    background: #f0f0f0;
+}
+
+.slot.filled {
+    background: #d0eaff;
+}
+
+.add-profile {
+    color: #555;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+canvas {
+    margin-top: 10px;
+}
+
+/* Picker overlay */
+#pickerOverlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    pointer-events: auto;
+    z-index: 1000;
+}
+
+#pickerOverlay.hidden {
+    display: none;
+    pointer-events: none;
+}
+
+#picker {
+    background: white;
+    width: 300px;
+    max-height: 400px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+#pickerList {
+    overflow-y: auto;
+    border-top: 1px solid #ccc;
+    margin-top: 5px;
+}
+
+.picker-item {
+    padding: 8px;
+    cursor: pointer;
+}
+
+.picker-item:hover {
+    background: #eee;
+}
+
+.hidden {
+    display: none;
+}
