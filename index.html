@@ -7,33 +7,30 @@
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="dark">
 
 <h1>Be Dino – Egg Gain Calculator</h1>
 
-<div class="profiles">
+<div class="main">
 
-    <div class="profile">
-        <div class="slot-row">
-            <button class="slot" data-type="dinosaur">Dinosaur</button>
-            <button class="slot" data-type="relic">Relic</button>
-            <button class="slot" data-type="relic">Relic</button>
-            <button class="slot" data-type="relic">Relic</button>
-            <button class="slot" data-type="fossil">Fossil</button>
-            <button class="slot" data-type="fossil">Fossil</button>
-            <button class="slot" data-type="fossil">Fossil</button>
-            <button class="slot" data-type="amber">Amber</button>
+    <!-- LEFT: Profiles -->
+    <div class="profiles-panel">
+    <div id="profiles">
+        <div id="addProfileBtn" class="add-profile">
+            + Add new Profile
         </div>
     </div>
+</div>
 
-    <div class="add-profile">+ Add new Profile</div>
+    <!-- RIGHT: Chart -->
+    <div class="chart-panel">
+        <canvas id="resultChart"></canvas>
+    </div>
 
 </div>
 
-<canvas id="resultChart" width="700" height="300"></canvas>
-
-<!-- Item Picker Modal -->
-<div id="pickerOverlay" class="hidden">
+<!-- Item Picker Overlay -->
+<div id="pickerOverlay">
     <div id="picker">
         <h3 id="pickerTitle"></h3>
         <div id="pickerList"></div>
